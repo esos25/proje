@@ -1,0 +1,1427 @@
+.body {
+  margin: 0 auto;
+  padding: 0;
+  background-color: white;
+  width: 100%;
+  max-width: 1920px;
+
+}
+
+.body .header {
+  padding-left: clamp(20px, 15vw, 300px);
+  padding-right: clamp(20px, 15vw, 300px);
+}
+
+
+.body .section1 {
+  padding-left: clamp(20px, 15vw, 300px);
+  padding-right: clamp(20px, 15vw, 300px);
+  background-color: #1E28320D;
+  overflow: hidden;
+  max-width: 100%;
+}
+
+html { 
+  box-sizing: border-box;
+}
+
+
+*, *::before, *::after {
+  box-sizing: inherit;
+}
+
+
+
+.header .nav-bar {
+  justify-content: space-between;
+  padding-top: 31px;
+  height: 59px;
+  align-items: center;
+  display: flex;
+}
+
+.header .category-nav {
+  display: flex;
+  font-size: clamp(12px, 2vw, 16px);
+  gap: clamp(15px, 3vw, 57.67px);
+}
+
+
+
+
+.header .category-nav a {
+  justify-content: space-between;
+  text-decoration: none;
+  letter-spacing: 0;
+  line-height: clamp(20px, 3vw, 24px);
+  font-size: clamp(12px, 2vw, 16px);
+  text-align: center;
+  color: black;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.body .header .nav-bar .center {
+  font-size: 28px;
+  font-family: AmstelvarAlpha;
+  text-align: center;
+
+}
+
+.body .header .nav-bar .right {
+  white-space: nowrap;
+  justify-content: end;
+  padding-top: 0;
+  display: flex;
+  gap: 22px;
+  text-align: right;
+
+}
+
+.header .nav-bar .right ul {
+  list-style: none;
+  display: flex;
+  gap: 21px;
+}
+
+.right ul li {
+  position: relative;
+
+}
+
+.header .nav-bar .right ul li a {
+  display: block;
+  text-decoration: none;
+  font-size: 18px;
+  color: black;
+  text-align: right;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Roboto', 'Helvetica Neue', sans-serif;
+}
+
+.right ul li .dropdown-content {
+  display: none;
+  position: absolute;
+  top: 100%;
+  /* ana linkin altına gelsin */
+  left: -35px;
+  background-color: white;
+  min-width: 130px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  border-radius: 5px;
+  z-index: 100;
+
+}
+
+.right ul li .dropdown-content a {
+
+  color: black;
+  text-align: center;
+  padding: 10px 15px;
+  display: flex;
+}
+
+.right ul li .dropdown-content a:hover {
+  background-color: #f0f0f0;
+}
+
+
+
+.right ul li:focus-within .dropdown-content {
+  display: block;
+
+}
+
+.body .container {
+  min-height: 562px;
+  padding-top: 81px;
+  display: flex;
+  max-width: 100%;
+  overflow-x: hidden;
+  box-sizing: border-box;
+}
+
+
+
+
+.body .container .p {
+  width: 100%;
+  max-width: 648px;
+  height: auto;
+  min-height: 364px;
+  padding-right: clamp(20px, 6.5vw, 300px);
+  box-sizing: border-box;
+}
+
+.body .container .img {
+  width: 100%;
+  display: flex;
+  justify-content: flex-end;
+}
+
+
+.body .container .img .img1 {
+  width: clamp(200px, 30vw, 400px);
+  height: auto;
+  display: block;
+  border-top-left-radius: 80px;
+  border-bottom-right-radius: 80px;
+  max-width: 100%;
+  object-fit: cover;
+}
+
+.body .container .p .baslik1 {
+  font-size: 35px;
+  font-family: 'roboto', sans-serif;
+
+  font-weight: 300;
+  font-style: light;
+}
+
+.body .container .p .p1 {
+  font-size: 30px;
+  padding-top: clamp(20px, 3.5vw, 52px);
+
+  font-family: 'roboto', sans-serif;
+  font-weight: 300;
+}
+
+.body .container .p .btn1 {
+
+  color: white;
+  background-color: black;
+  font-family: 'roboto', sans-serif;
+  font-size: 29px;
+  width: 100%;
+  height: 72px;
+  max-width: 223px;
+}
+
+
+
+
+.body .section2 .brandimg {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 70px;
+  gap: clamp(20px, 5vw, 80px);
+  margin-top: clamp(30px, 6vw, 90px);
+  background-color: white;
+}
+
+
+
+
+
+
+.body .section2 {
+  background-color: white;
+  margin-top: clamp(30px, 6vw, 90px);
+  padding-left: clamp(20px, 15vw, 300px);
+  padding-right: clamp(20px, 15vw, 300px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: 1320px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+
+
+.body .section2 .modelimg {
+  margin-top: clamp(30px, 6vw, 90px);
+  width: 100%;
+  max-width: 1320px;
+  height: clamp(300px, 45vw, 648px);
+  display: grid;
+  gap: clamp(12px, 2vw, 24px);
+  grid-template-columns: 2fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+
+
+
+.body .section2 .modelimg .left {
+  width: clamp(300px, 40vw, 648px);
+  height: clamp(300px, 40vw, 648px);
+}
+
+
+.body .section2 .modelimg .right {
+  display: grid;
+  width: clamp(300px, 80vw, 624px);
+  aspect-ratio: 1 / 1;
+  /* Kareyi korur */
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  gap: clamp(12px, 2vw, 24px);
+
+
+
+}
+
+.body .section3 {
+  margin-top: clamp(30px, 6vw, 90px);
+  padding-left: clamp(20px, 15vw, 300px);
+  padding-right: clamp(20px, 15vw, 300px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: 1320px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+
+
+
+
+.body .section3 .p3 {
+  font-size: 4vw;
+  text-align: center;
+  font-family: 'roboto', sans-serif;
+}
+
+
+
+.body .section3 .Products {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  max-width: 1320px;
+  margin: 0 auto;
+}
+
+
+
+.body .section3 .Products ul {
+  display: flex;
+  list-style: none;
+  gap: 40.35px;
+  margin: 0;
+  padding: 0;
+}
+
+
+
+.body .section3 .Products .btn2 button {
+  width: clamp(70px, 10vw, 92px);
+  height: clamp(24px, 5vw, 32px);
+  color: #f2f2f2;
+  background-color: black;
+  font-size: clamp(12px, 2vw, 16px);
+  font-family: 'Open Sans', sans-serif;
+}
+
+
+
+.body .section3 .Products .btn2 {
+  text-align: right;
+}
+
+
+
+.body .section3 .section3images {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  /* 4 sütun sabit */
+  gap: clamp(12px, 2vw, 24px);
+  width: 100%;
+  max-width: 1320px;
+  margin: 0 auto;
+  padding-top: clamp(20px, 3vw, 35px);
+
+}
+
+
+
+.body .section3 .section3images .section3img {
+  /* Burası ürün kartı, grid'e gerek yok */
+  background-color: #f9f9f9;
+
+  text-align: center;
+}
+
+
+
+.body .section3 .section3images .section3img img {
+  width:100%;
+  max-width: 312px;
+  height: auto;
+  object-fit: cover;
+}
+
+.body .section3 .section3images .section3img .imgexp p {
+  display: inline;
+  margin-right: 198px;
+  justify-content: space-between;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-size: 16px;
+  margin: 10px;
+  font-weight: 400;
+
+  display: flex;
+  justify-content: space-between;
+  /* Yazıyı ve fiyatı iki uca yaslar */
+  align-items: center;
+
+}
+
+.body .section3 .section3images .section3img .imgexp .title {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  display: flex;
+  margin-left: 10px;
+  margin-top: 18px;
+  margin-right: auto;
+  margin-bottom: 16px;
+}
+
+.body .section3 .section3images .section3img .imgexp .price {
+  margin: 0;
+  font-weight: 600;
+  font-style: 'semibold';
+
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.body .section4 {
+  margin-top: 140px;
+  background-image: url("../img/images/background.jpg");
+  width: 100%;
+  height: 776px;
+  display: none;
+
+}
+
+
+.body .section4 img {
+  position: relative;
+  width: 191px;
+  height: 81px;
+  padding-top: 233px;
+  padding-left: 1083px;
+
+}
+
+.body .section4 p {
+  margin-left: 1083px;
+  color: white;
+  font-size: 26px;
+  font-family: 'Roboto';
+  line-height: 40px;
+
+
+}
+
+.body .section4 .btn3 {
+  width: 237px;
+  height: 72px;
+  background-color: white;
+  color: black;
+  font-size: 29px;
+  font-weight: 400;
+  font-family: 'Roboto';
+  margin-left: 1083px;
+}
+
+
+
+.body .section5 .p3 {
+  width: 100%;
+  font-size: 50px;
+  text-align: center;
+  font-family: 'roboto', sans-serif;
+
+}
+
+
+
+
+.body .section5 .productsmenu ul {
+  display: flex;
+  list-style: none;
+  gap: 40.35px;
+  float: left;
+}
+
+
+
+.body .section5 .btn2 {
+  text-align: right;
+
+}
+
+.body .section5 .btn2 button {
+  width: 92px;
+  height: 32px;
+  color: #f2f2f2;
+  background-color: black;
+  font-size: 16px;
+  font-family: 'open sans', sans-serif;
+
+}
+
+.section5 {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+
+
+
+
+
+.body .section5 .products5 .section5img {
+  /* Burası ürün kartı, grid'e gerek yok */
+  background-color: #f9f9f9;
+
+  text-align: center;
+
+
+}
+
+
+
+
+
+
+
+
+.body .section5 .products5 .section5img .imgexp p {
+  display: inline;
+  margin-right: 198px;
+  justify-content: space-between;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-size: 16px;
+  margin: 10px;
+  font-weight: 400;
+
+  display: flex;
+  justify-content: space-between;
+  /* Yazıyı ve fiyatı iki uca yaslar */
+  align-items: center;
+
+}
+
+.body .section5 .products5 .section5img .imgexp .title {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  display: flex;
+  margin-left: 10px;
+  margin-top: 18px;
+  margin-right: auto;
+  margin-bottom: 16px;
+}
+
+.body .section5 .products5 .imgexp .price {
+  margin: 0;
+  font-weight: 600;
+  font-style: 'semibold';
+
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.body .section6 {
+  background-color: #1E28320D;
+  width: 100%;
+  margin-top: 140px;
+
+}
+
+.body .section6 .section6first h2 {
+  text-align: center;
+  font-size: 50px;
+  font-family: 'Roboto';
+  font-weight: 500;
+  padding-top: 100px;
+
+}
+.section6first {
+  display: grid;
+  justify-content: center;
+}
+.body .section6 .section6first .images6 {
+  padding-left: 300px;
+  padding-right: 300px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+
+
+
+.body .section6 .section6bottom h2 {
+  text-align: center;
+  font-family: 'Roboto';
+  font-weight: 500;
+  font-size: 50px;
+  padding-top: 70px;
+}
+
+.px {
+  display: flex;
+  gap: 10px;
+  /* input ile buton arası boşluk */
+  align-items: center;
+  justify-content: center;
+  /* ortala */
+  margin-top: 20px;
+  padding-bottom: 100px;
+}
+
+.px input {
+  padding: 10px;
+  border: none;
+  color: black;
+  background-color: transparent;
+  outline: none;
+  border-radius: 5px;
+  width: 117px;
+  font-family: 'Roboto';
+  font-style: 'SemiBold';
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.px button {
+  padding: 10px 20px;
+  background-color: var(#1E28320D);
+  color: rgb(0, 0, 0);
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 400;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-style: 'Regular';
+}
+
+.px button:hover {
+  background-color: #1E28320D;
+}
+
+.px .px1 {
+  width: 643px;
+}
+
+.px .px2 {
+  width: 91px;
+}
+
+.px .px1 hr {
+  height: 2px;
+  background-color: black;
+}
+
+.px .px2 hr {
+  height: 2px;
+  background-color: black;
+}
+
+.section7 {
+  display: flex;
+  margin-bottom: 140px;
+}
+
+.section7 .section7footer {
+  padding-top: 140px;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 90px;
+}
+
+
+
+.section7 .section7footer .footer1 {
+  width: 392px;
+  height: 207px;
+  padding-left: 300px;
+  display: flex;
+  flex-wrap: wrap;
+
+}
+
+.section7 .section7footer .footer1 i {
+  gap: 36px;
+  width: 25px;
+  height: 25px;
+}
+
+.section7 .section7footer .footer1 p {
+  font-size: 28px;
+  font-weight: 400;
+  font-family: 'AmstelvarAlpha';
+  line-height: 100%;
+}
+
+.section7 .section7footer .footer1 span {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  color: #1E2832BF;
+  height: 84px;
+  width: 392px;
+  letter-spacing: 0px;
+}
+
+.section7 .section7footer .footer2 {
+  width: 200px;
+  height: 212px;
+  padding-left: 56px;
+}
+
+.section7 .section7footer .footer2 h6 {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+
+}
+
+.section7 .section7footer .footer2 p {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 24px;
+}
+
+.section7 .section7footer .footer3 {
+  width: 200px;
+  height: 212px;
+  padding-left: 136px;
+}
+
+.section7 .section7footer .footer3 h6 {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.section7 .section7footer .footer3 p {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 24px;
+}
+
+.section7 .section7footer .footer4 {
+  width: 199px;
+  height: 212px;
+  padding-right: 300px;
+  padding-left: 137px;
+}
+
+.section7 .section7footer .footer4 h6 {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.section7 .section7footer .footer4 p {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 24px;
+}
+
+.section8 {
+  height: 52px;
+  width: 100%;
+  background-color: #1E2832;
+  display: flex;
+
+}
+
+
+
+.section8 p {
+  color: white;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+
+}
+
+.section8 img {
+
+
+  height: 24px;
+  width: 283px;
+  padding-top: 14px;
+}
+
+.section8 a {
+  padding-top: 10px;
+  height: 32px;
+  font-weight: 400;
+  font-size: 16px;
+  color: white;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+  text-decoration: none;
+}
+
+
+
+.section8 p {
+  padding-left: 0px;
+  justify-items: center;
+  width: 90%;
+}
+
+.section8 img {
+  padding-left: 0px;
+  width: 90%;
+}
+
+.section8 a {
+  padding-left: 30px;
+
+}
+
+
+
+.hamburger {
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+  margin-right: 5px;
+}
+
+.hamburger span {
+  height: 3px;
+  width: 25px;
+  background: #333;
+  margin: 4px 0;
+  border-radius: 2px;
+}
+
+/* Side menu */
+.side-menu {
+  height: 100%;
+  width: 0;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background-color: #444;
+  overflow-x: hidden;
+  transition: 0.3s;
+  padding-top: 60px;
+  z-index: 1000;
+}
+
+.side-menu a {
+  padding: 10px 20px;
+  text-decoration: none;
+  font-size: 18px;
+  color: white;
+  display: block;
+}
+
+.side-menu a:hover {
+  background: #333;
+}
+
+/* Close button */
+.side-menu .closebtn {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  font-size: 30px;
+  color: white;
+  text-decoration: none;
+}
+
+
+
+.side-menu .closebtn {
+  display: block;
+}
+
+
+
+
+.search-box {
+  position: relative;
+}
+
+
+
+.search-box input {
+  display: none;
+  /* başlangıçta gizli */
+  padding: 5px 10px;
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  margin-left: 10px;
+}
+
+.search-box.active input {
+  display: inline-block;
+}
+
+@media screen   and (max-width: 768px) {
+  .body {
+    margin: 0 !important;
+    padding: 0 !important;
+    box-sizing: border-box;
+    width: 100%;
+  }
+  .body .section2 .modelimg {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    /* sol büyük, sağ dar */
+    grid-template-rows: 1fr 1fr;
+    /* sol görsel 2 satır kaplayacak */
+    gap: clamp(12px, 2vw, 24px);
+    width: 100%;
+    max-width: 1320px;
+    margin-top: clamp(30px, 6vw, 90px);
+    /* height: ...  sabit yükseklik verme */
+  }
+
+  .section5 .productsmenu {
+
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+  }
+
+  .header {
+    padding-left: 7% !important;
+  }
+
+  .section2 .brandimg {
+    width: 100%;
+  }
+
+  .section3 {
+    margin-left: 5%;
+    margin-top: 200px;
+  }
+
+  .category-nav {
+    width: 100%;
+    gap: 20px !important;
+    padding-left: 20px;
+  }
+
+  .body {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .container {
+    width: 100%;
+  }
+
+  .section1 {
+    width: 100%;
+    overflow: hidden;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+
+  .section2 {
+    width: 100%;
+    margin-bottom: 50%;
+    padding-left: 7% !important;
+
+  }
+
+  .modelimg .left {
+    display: none;
+  }
+
+  .modelimg .right img {
+    display: grid;
+    padding-left: 7%;
+
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 10px;
+  }
+
+  .modelimg.left img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+
+
+  }
+
+  .modelimg.right img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .section5 {
+    width: 100%;
+
+  }
+
+  .section5 .products5 {
+    padding-left: 7%;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  .section5 .productsmenu {
+    padding-left: 7% !important;
+
+  }
+
+  .section5 .productsmenu .btn2 {
+    padding-right: 6%;
+  }
+
+  .section6 {
+    width: 100%;
+
+
+  }
+
+  .section7 {
+    margin-left: 5%;
+    width: 100%;
+
+    padding-left: 0px;
+  }
+
+  .section7 .section7footer .footer1 {
+    padding-left: 10%;
+    width: 100%;
+
+  }
+
+  .section7 .section7footer .footer2 {
+    width: 100%;
+    padding-left: 5%;
+  }
+
+  .section7 .section7footer .footer3 {
+    width: 100%;
+    padding-left: 5%;
+  }
+
+  .section7 .section7footer .footer4 {
+    width: 100%;
+    padding-left: 5%;
+
+  }
+
+  .section8 {
+
+    width: 100%;
+    padding-left: 5% !important;
+
+  }
+
+  .body .section6 .section6first .images6 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    padding-left: 10%;
+
+
+  }
+
+  .brandimg img:nth-child(n+4) {
+    display: none;
+
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  .section8 p {
+    padding-left: 7% !important;
+  }
+
+  .section8 img {
+    padding-left: 7% !important;
+    width: 40% !important;
+    height: auto;
+  }
+
+  .section8 a {
+    padding-left: 15% !important;
+  }
+
+}
+
+
+@media screen and (max-width: 480px) {
+  
+  .section2 .brandimg {
+    gap: 0px !important;
+  }
+ .body .section6 .section6first h2 {
+    font-size: 40px !important;
+  }
+  .images6 img {
+    width: 175px;
+  }
+  .body .section5 .productsmenu ul {
+    padding-left: 2%;
+
+  }
+      .section5 .productsmenu { 
+        padding-left: 0px !important;
+        gap: 10px;
+      }
+  .body .section3 {
+    margin: 0;
+  }
+.body .section3 .Products {
+  gap: 5%;
+}
+  /* Section 1 */
+  .section1 {
+    width: 100% !important;
+    max-width: 480px;
+    height: 1000px;
+    box-sizing: border-box;
+    overflow: hidden;
+  }
+
+  .img1 {
+    width: min(75vw, 350px);
+    padding-top: 60px !important;
+    max-width: 100%;
+    object-fit: cover;
+  }
+
+  /* Navbar / Kategoriler */
+  .category-nav {
+    display: none !important;
+  }
+
+  /* Container düzeni */
+  .container {
+    display: block !important;
+    width: 100%;
+    overflow: hidden;
+    box-sizing: border-box;
+  }
+
+  /* Marka görselleri satırı */
+  .brandimg img:nth-child(n+4) {
+    display: none;
+  }
+
+  .brandimg img {
+    margin-left: 0 !important;
+    max-width: 40%;
+    height: auto;
+    flex: 1 1 calc((100% - 20px) / 3);
+  }
+
+  /* Section 2 */
+
+
+  /* Model grid (Section 2) – mobilde esnek yerleşim */
+  .modelimg {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    max-width: 100%;
+  }
+
+  .modelimg .left {
+    flex: 1 1 100%;
+    max-width: 100%;
+    height: auto;
+  }
+
+  .modelimg .left img {
+    width: 100%;
+  }
+
+  .modelimg .right {
+    padding-top: 30px;
+    flex: 1 1 calc(25% - 6px);
+    height: auto;
+  }
+
+  .modelimg .right img {
+    width: 100%;
+  }
+
+  /* Section 3 */
+  .section3 {
+    width: 100%;
+    padding-left: 0 !important;
+  }
+
+  .p3 p {
+    font-size: 30px;
+  }
+
+  .Products {
+    width: 100%;
+  }
+
+  .Products ul {
+    gap: 15px !important;
+  }
+
+  /* Not: Bu kural global .btn2’yi etkiler; sadece Section 3’te isteniyorsa
+     .section3 .btn2 olarak daraltabilirsin. */
+  .section3 .btn2,
+  .section5 .btn2 {
+    display: flex;
+    align-items: center;
+    padding-right: 15px;
+  }
+
+  .section3images {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr) !important;
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .section3img img {
+    width: 200px;
+  }
+
+  /* Section 4 */
+  .section4 {
+    display: none;
+  }
+
+  /* Section 5 */
+  .p3 h2 {
+    font-size: 35px;
+    padding-top: 20px;
+  }
+
+  .productsmenu ul {
+    gap: 20px !important;
+  }
+
+  .section5 .products5 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    padding-left: 0px;
+
+  }
+
+  .section5 {
+    width: 100%;
+  }
+
+  .section5img {
+   width: 100%;
+    height: auto;
+    gap: 20px;
+  }
+
+  .section5img img {
+    width: 200px;
+    height: auto;
+    object-fit: cover;
+  }
+
+  .productsmenu {
+    padding-left: 0 !important;
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+  }
+
+  /* Section 6 */
+  .section6 {
+    width: 100%;
+  }
+
+  .section6 .section6first .images6 {
+    padding-left: 10px !important;
+    display: grid !important;
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+
+
+  .section7 .section7footer .footer1 {
+    padding-left: 0 !important;
+  }
+
+  .section7 .section7footer {
+    display: none;
+  }
+
+  .section8 {
+    width: 100%;
+    padding-left: 0px !important;
+  }
+
+  .section8 p {
+    padding-left: 0;
+    justify-items: center;
+    width: 90%;
+  }
+
+  .section8 img {
+    padding-left: 0;
+    width: 90%;
+  }
+
+  .section8 a {
+    padding-left: 30px;
+  }
+
+  /* Arama kutusu */
+  .search-box {
+    display: none;
+  }
+}
+
+@media screen and (min-width: 769px) and (max-width:1919px) {
+  .section5 .productsmenu {
+    display: flex;
+    justify-content: space-between;
+    padding-left: 10%;
+  }
+  .section3 {
+    margin-top: 105;
+  }
+.section2 {
+  margin-bottom: 10%;
+}
+  .productsmenu .btn2 {
+    display:flex;
+    justify-content: end;
+    
+    padding-right: 10%;
+  }
+
+  .section5 .products5 {
+    display: flex;
+    gap: 3%;
+    padding-left: 10%;
+  }
+ 
+  .section3 .section3first .Products {
+
+    justify-content: space-between;
+    padding-left: 10%;
+
+  }
+  .section8 img {
+    width: 40%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+  }
+  .section7 .section7footer .footer1 {
+    padding-left: 10%;
+  }
+  .body .section6 .section6first .images6 {
+    padding-left: 10%;
+  }
+  
+}
+
+
+
+
+
+
+
+
+
+
+
+@media screen and (min-width: 1920px) {
+  .products5 .section5img img {
+    width: 312px;
+    height: 478px;
+  }
+.productsmenu .btn2 {
+    display:flex;
+    justify-content: end;
+    
+    padding-right: 10%;
+  }
+
+
+  /* Section 3 padding */
+  .section3 {
+    padding-left: clamp(20px, 15vw, 300px);
+    padding-right: clamp(20px, 15vw, 300px);
+  }
+
+  /* Section 5 ürün menüsü */
+  .section5 .productsmenu {
+    display: flex;
+    justify-content: center;
+    padding-left: 15%;
+  }
+
+  .section3first .Products .btn2 {
+    padding-right: 5%;
+  }
+
+  .section3first .Products {
+    padding-left: 5%;
+  }
+
+  .productsmenu ul {
+    gap: 40.35px;
+  }
+
+  .section5 .btn2 {
+    display: flex;
+    justify-content: flex-end;
+  }
+
+  .section5 .products5 {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    padding-left: 15%;
+  }
+
+  /* Section 5 img boyutları */
+  .products5 .section5img img {
+    width: 312px;
+    height: 400px;
+    /* desktop versiyon */
+  }
+
+  /* Section 8 padding */
+  .section8 p {
+    padding-left: 300px;
+  }
+
+  .section8 img {
+    padding-left: 375px;
+  }
+
+  .section8 a {
+    padding-left: 375px;
+  }
+
+  /* Side-menu close button sadece mobilde görünmesin */
+  .side-menu .closebtn {
+    display: none;
+  }
+}
